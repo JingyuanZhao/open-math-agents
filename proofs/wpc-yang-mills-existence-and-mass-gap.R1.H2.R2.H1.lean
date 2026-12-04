@@ -8,6 +8,8 @@ open Metric Bornology
 
 set_option linter.style.haveILetI false
 
+-- Credit: @JingyuanZhao
+
 /-
 H2.H1: a regular Wilson lattice family exists for every simple gauge group.
 
