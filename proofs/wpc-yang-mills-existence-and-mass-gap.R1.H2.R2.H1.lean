@@ -115,3 +115,4 @@ theorem OMA.solution : OMA.R_wpc_yang_mills_existence_and_mass_gap_R1_H2_R2.H1 :
   intro g hn hg
   exact ⟨C g, C_reg g⟩
 -- CI retrigger 2026-12-08: no content change (prior run hit infra startup-failure window)
+-- CI retrigger 2 (2026-12-08T05:32Z): no content change (prior run hit repo-wide startup-failure window)
