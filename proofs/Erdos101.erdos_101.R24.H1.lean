@@ -392,3 +392,4 @@ end OMA.Erdos101R24
 open scoped EuclideanGeometry
 
 theorem OMA.solution : OMA.R_Erdos101_erdos_101_R24.H1 := OMA.Erdos101R24.h1_main
+-- CI retrigger 2026-12-08: no content change (prior run hit infra startup-failure window)
